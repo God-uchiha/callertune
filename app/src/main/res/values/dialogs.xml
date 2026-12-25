@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Applied on top of AppTheme when the chosen look is light, so dialogs are readable. -->
+    <style name="DialogsLight" parent="">
+        <item name="android:alertDialogTheme">@android:style/Theme.Material.Light.Dialog.Alert</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+# Signing and secrets: never commit
+release.properties
+*.jks
+*.keystore
+*.p12
+local.properties
+*.pem
+
+# Build output
+build/
+.gradle/
+*.apk
+*.aab
+.idea/
+captures/
+.cg/

@@ -1,0 +1,28 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+            <ImageView android:id="@+id/favorite" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true" android:contentDescription="Favorite" android:src="@drawable/ic_star_border" />
+            <ImageView android:id="@+id/edit" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true" android:contentDescription="Edit contact" android:src="@drawable/ic_edit" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="112dp" android:layout_height="112dp" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp" android:background="@drawable/avatar">
+            <TextView android:id="@+id/initial" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="@color/accent" android:textSize="42sp" />
+            <ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <TextView android:id="@+id/name" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="14dp" android:textSize="28sp" />
+        <TextView android:id="@+id/subtitle" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" />
+        <LinearLayout android:id="@+id/numbers" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:orientation="vertical" />
+        <LinearLayout style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical">
+            <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Recent calls" />
+            <LinearLayout android:id="@+id/recentList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <TextView android:id="@+id/recentNote" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" />
+            <Button android:id="@+id/recentAllow" style="@style/ButtonOutline" android:text="Allow call history" android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="vertical">
+            <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CallerTune ringtone" />
+            <TextView android:id="@+id/ringtoneName" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" android:text="" />
+            <Button android:id="@+id/ringtoneBtn" style="@style/ButtonOutline" android:text="Ringtone settings" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

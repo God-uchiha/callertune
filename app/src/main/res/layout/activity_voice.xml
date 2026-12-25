@@ -1,0 +1,26 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="Voice\nAssistant" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="For someone at your phone, not for phone calls. Nothing is recorded or saved." />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/voiceState" android:layout_marginTop="12dp" android:text="Ready" />
+        <com.callertune.app.ModelButton style="@style/ButtonOutline" />
+        <CheckBox android:id="@+id/hindi" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:text="Speak Hindi (off means Indian English)" />
+        <Button android:id="@+id/greet" style="@style/ButtonOutline" android:text="Start with a greeting" />
+        <Button android:id="@+id/talk" style="@style/Button" android:text="Tap and speak" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/transcript" android:layout_marginTop="16dp" android:textIsSelectable="true" android:text="" />
+        <Button android:id="@+id/clear" style="@style/ButtonOutline" android:text="Stop and clear" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="22sp" android:layout_marginTop="28dp" android:text="Online voice (optional)" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ElevenLabs gets only the words the assistant speaks. They can repeat what the person said, so tell them. It needs internet and uses your ElevenLabs credits." />
+        <CheckBox android:id="@+id/online" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:text="Use the ElevenLabs voice" />
+        <EditText android:id="@+id/apiKey" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Paste your ElevenLabs API key" android:inputType="textPassword" />
+        <Button android:id="@+id/saveKey" style="@style/ButtonOutline" android:text="Save key" />
+        <Button android:id="@+id/chooseVoice" style="@style/ButtonOutline" android:text="Choose voice" />
+        <Button android:id="@+id/deleteKey" style="@style/ButtonOutline" android:text="Delete key" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/keyState" android:text="" />
+        <TextView android:id="@+id/voiceCommands" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+        <Button android:id="@+id/copyVoice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

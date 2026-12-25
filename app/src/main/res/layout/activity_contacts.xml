@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:paddingStart="8dp" android:text="Contacts" />
+    </LinearLayout>
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:background="@drawable/card" android:hint="Search name or number" android:inputType="text" android:padding="14dp" android:textColor="@color/white" android:textColorHint="@color/muted" />
+    <CheckBox android:id="@+id/withoutOnly" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Only contacts without a custom ringtone" android:textColor="@color/muted" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" />
+        <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/Muted" android:gravity="center" android:text="Loading contacts…" />
+    </FrameLayout>
+    <include layout="@layout/view_player" />
+</LinearLayout>

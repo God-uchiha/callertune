@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingTop="16dp">
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/stroke" />
+    <TextView android:id="@+id/sharedWho" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:textSize="20sp" />
+    <TextView android:id="@+id/sharedDetail" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+    <Button android:id="@+id/sharedFirst" style="@style/ButtonOutline" android:text="" android:visibility="gone" />
+    <Button android:id="@+id/sharedSecond" style="@style/ButtonOutline" android:text="" android:visibility="gone" />
+    <Button android:id="@+id/sharedRemove" style="@style/ButtonOutline" android:text="Remove connection" />
+</LinearLayout>

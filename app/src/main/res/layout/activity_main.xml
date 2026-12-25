@@ -1,0 +1,59 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <TextView style="@style/Muted" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:letterSpacing="0.25" android:text="CALLERTUNE" />
+            <Button android:id="@+id/studioLink" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="?android:attr/selectableItemBackground"
+                android:onClick="openStudio" android:text="Studio" android:textAllCaps="false"
+                android:textColor="@color/accent" />
+            <Button android:id="@+id/settings" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="?android:attr/selectableItemBackground"
+                android:text="Settings" android:textAllCaps="false" android:textColor="@color/accent" />
+        </LinearLayout>
+
+        <TextView style="@style/Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28dp"
+            android:text="Hear who\nit is." android:textSize="52sp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:gravity="center_vertical">
+            <TextView android:id="@+id/customCount" style="@style/Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–"
+                android:textColor="@color/accent" android:textSize="64sp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp">
+                <TextView style="@style/Muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="people with their own sound" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView style="@style/Muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Contacts in total: " />
+                    <TextView android:id="@+id/totalCount" style="@style/Muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button android:id="@+id/grant" style="@style/Button" android:text="Allow contacts access" />
+        <Button android:id="@+id/quickAssign" style="@style/Button" android:layout_marginTop="18dp"
+            android:text="Give someone a sound" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:id="@+id/manageContacts" style="@style/ButtonOutline" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_marginEnd="6dp" android:text="People" />
+            <Button android:id="@+id/audioLibrary" style="@style/ButtonOutline" android:layout_width="0dp"
+                android:layout_weight="1" android:layout_marginStart="6dp" android:text="Sounds" />
+        </LinearLayout>
+        <Button android:id="@+id/sharedLink" style="@style/ButtonOutline" android:text="Shared Ringtone" />
+        <com.callertune.app.TunesButton style="@style/ButtonOutline" android:text="My Caller Tunes" />
+        <com.callertune.app.ScreeningButton style="@style/ButtonOutline" android:text="Call Screening" />
+        <com.callertune.app.AssistantButton style="@style/ButtonOutline" android:text="Message Assistant" />
+
+        <TextView style="@style/Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="40dp" android:text="Lately"
+            android:textSize="26sp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="10dp"
+            android:background="@color/stroke" />
+        <TextView android:id="@+id/noRecent" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:text="Quiet so far. Choose someone and give them a sound." />
+        <LinearLayout android:id="@+id/recent" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+        <LinearLayout android:id="@+id/defaultCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:clickable="true"
+            android:focusable="true" android:orientation="vertical" android:paddingTop="10dp"
+            android:paddingBottom="10dp">
+            <TextView style="@style/Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Everyone else" android:textSize="22sp" />
+            <TextView android:id="@+id/systemDefault" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Phone ringtone: …" />
+            <TextView android:id="@+id/appDefault" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="CallerTune choice: not set" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

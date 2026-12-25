@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:paddingStart="8dp" android:paddingTop="8dp" android:text="Keypad" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:id="@+id/matches" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </ScrollView>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:gravity="center_vertical" android:minHeight="60dp" android:orientation="horizontal">
+        <ImageView android:id="@+id/paste" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true" android:contentDescription="Paste a number" android:src="@drawable/ic_paste" />
+        <TextView android:id="@+id/display" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:singleLine="true" android:hint="Enter number" android:textColor="@color/white" android:textColorHint="@color/muted" android:textSize="34sp" />
+        <ImageView android:id="@+id/delete" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:clickable="true" android:focusable="true" android:contentDescription="Delete last digit. Hold to clear." android:src="@drawable/ic_backspace" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/pad" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:orientation="vertical" />
+    <ImageView android:id="@+id/callBtn" android:layout_width="64dp" android:layout_height="64dp" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp" android:padding="18dp" android:clickable="true" android:focusable="true" android:contentDescription="Call" android:src="@drawable/ic_call" />
+</LinearLayout>

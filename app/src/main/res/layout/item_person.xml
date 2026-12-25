@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:descendantFocusability="blocksDescendants">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:paddingTop="16dp" android:paddingBottom="4dp">
+        <FrameLayout android:layout_width="56dp" android:layout_height="56dp" android:background="@drawable/avatar">
+            <TextView android:id="@+id/initial" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:gravity="center" android:textColor="@color/accent" android:textSize="22sp" />
+            <ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:importantForAccessibility="no" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="10dp">
+            <TextView android:id="@+id/name" style="@style/Title" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="19sp" />
+            <TextView android:id="@+id/number" style="@style/Muted" android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+            <TextView android:id="@+id/tone" style="@style/Muted" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:ellipsize="middle" android:singleLine="true" />
+        </LinearLayout>
+        <com.callertune.app.SoundMark android:id="@+id/mark" android:layout_width="44dp"
+            android:layout_height="28dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="14dp">
+        <Button android:id="@+id/rowPreview" style="@style/ButtonOutline" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginTop="4dp" android:minHeight="44dp" android:layout_marginEnd="8dp" android:text="Preview" />
+        <Button android:id="@+id/rowChange" style="@style/ButtonOutline" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginTop="4dp" android:minHeight="44dp" android:text="Change" />
+        <Button android:id="@+id/rowRemove" style="@style/ButtonOutline" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginTop="4dp" android:minHeight="44dp" android:layout_marginStart="8dp" android:text="Remove" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/stroke" />
+</LinearLayout>

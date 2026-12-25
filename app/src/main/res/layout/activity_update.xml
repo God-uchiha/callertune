@@ -1,0 +1,23 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="App\nUpdates" />
+        <TextView android:id="@+id/versions" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <TextView android:id="@+id/updateStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textSize="18sp" android:text="" />
+        <TextView android:id="@+id/updateNotes" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="" />
+        <ProgressBar android:id="@+id/updateBar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:max="100" android:visibility="gone" />
+        <Button android:id="@+id/installNow" style="@style/Button" android:text="Download and install" android:visibility="gone" />
+        <Button android:id="@+id/cancelDownload" style="@style/ButtonOutline" android:text="Cancel download" android:visibility="gone" />
+        <Button android:id="@+id/releaseInfo" style="@style/ButtonOutline" android:text="Release information" android:visibility="gone" />
+        <Button android:id="@+id/checkNow" style="@style/ButtonOutline" android:text="Check for updates" />
+        <TextView android:id="@+id/lastChecked" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="22sp" android:layout_marginTop="24dp" android:text="Update address" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="The https address of your update.json file. Publishing a release means changing that hosted file only." />
+        <EditText android:id="@+id/manifestUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="https://…/update.json" android:inputType="textUri" android:singleLine="true" />
+        <Button android:id="@+id/saveUrl" style="@style/ButtonOutline" android:text="Save address" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="22sp" android:layout_marginTop="24dp" android:text="History" />
+        <TextView android:id="@+id/updateHistory" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+    </LinearLayout>
+</ScrollView>

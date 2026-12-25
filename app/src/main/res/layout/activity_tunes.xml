@@ -1,0 +1,31 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="My Caller\nTunes" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="The song callers hear while your phone rings. Your mobile operator plays it, so you set it in their app. CallerTune cannot set it, and your own MP3s cannot be used here." />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Your operator" />
+        <TextView android:id="@+id/carrier" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/operator" style="@style/ButtonOutline" android:text="Change operator" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="How to set it" />
+        <TextView android:id="@+id/steps" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/openOperator" style="@style/Button" android:text="Open operator app" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Default tune" />
+        <TextView android:id="@+id/current" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="18sp" android:text="" />
+        <TextView android:id="@+id/currentState" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/noteDefault" style="@style/ButtonOutline" android:text="Note the song I set" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Special callers" />
+        <TextView android:id="@+id/perCaller" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <LinearLayout android:id="@+id/peopleSection" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <Button android:id="@+id/addPerson" style="@style/ButtonOutline" android:text="Note a contact's tune" />
+            <LinearLayout android:id="@+id/people" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:text="To check it really works, ask someone to call you and tell you what they hear." />
+    </LinearLayout>
+</ScrollView>

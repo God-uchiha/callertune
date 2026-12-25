@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Plain-Java tests
+        run: sh tools/run-tests.sh
+      - name: Security checks (manifest, permissions, secrets, logs)
+        run: sh tools/security-check.sh
+      - name: Version consistency
+        run: |
+          code=$(grep -oE 'versionCode *= *[0-9]+' app/build.gradle.kts | grep -oE '[0-9]+' | head -1)
+          echo "versionCode in Gradle: $code"
+          test -n "$code"
+      - name: Build debug APK
+        if: hashFiles('gradlew') != ''
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon

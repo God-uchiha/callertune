@@ -1,0 +1,25 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="App\nCalls" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Free calls over the internet. People reach you from a SIP app such as Linphone, not through your phone number. Keep this screen open to receive calls. The AI does not answer yet." />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/sipState" android:layout_marginTop="12dp" android:text="Not connected." />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="22sp" android:layout_marginTop="24dp" android:text="Your account" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Make a free account at linphone.org, then enter it here." />
+        <EditText android:id="@+id/sipUser" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Username" android:inputType="text" android:singleLine="true" />
+        <EditText android:id="@+id/sipDomain" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Server (sip.linphone.org)" android:inputType="textUri" android:singleLine="true" />
+        <EditText android:id="@+id/sipPass" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Password" android:inputType="textPassword" android:singleLine="true" />
+        <Button android:id="@+id/sipConnect" style="@style/Button" android:text="Save and connect" />
+        <Button android:id="@+id/sipForget" style="@style/ButtonOutline" android:text="Remove account from this phone" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/sipAddress" android:textIsSelectable="true" android:text="" />
+        <LinearLayout android:id="@+id/callCard" style="@style/Card" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:orientation="vertical" android:visibility="gone">
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:id="@+id/callFrom" android:text="" />
+        <Button android:id="@+id/answer" style="@style/Button" android:text="Answer" />
+        <Button android:id="@+id/decline" style="@style/ButtonOutline" android:text="Decline" />
+        <Button android:id="@+id/hangup" style="@style/ButtonOutline" android:text="Hang up" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,21 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="22dp">
+    <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+        android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+        android:src="@drawable/ic_back" />
+    <TextView android:id="@+id/title" style="@style/Title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sounds" android:textSize="40sp" />
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:background="@drawable/card"
+        android:hint="Find a sound" android:inputType="text" android:padding="14dp"
+        android:textColor="@color/white" android:textColorHint="@color/muted" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/sort" style="@style/ButtonOutline" android:layout_width="0dp"
+            android:layout_weight="1" android:layout_marginEnd="8dp" android:text="Sorted by: Newest" />
+        <Button android:id="@+id/importButton" style="@style/Button" android:layout_width="0dp"
+            android:layout_weight="1" android:text="Import audio" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8dp" android:divider="@null" />
+        <TextView android:id="@+id/empty" style="@style/Muted" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center"
+            android:text="No sounds yet. Import one to begin." />
+    </FrameLayout>
+    <include layout="@layout/view_player" />
+</LinearLayout>

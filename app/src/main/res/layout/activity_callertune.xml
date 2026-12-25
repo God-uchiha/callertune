@@ -1,0 +1,25 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="Caller\nTune" />
+        <TextView android:id="@+id/hubSummary" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:textSize="22sp" android:text="Ringtones" />
+        <Button android:id="@+id/hubGive" style="@style/Button" android:text="Give someone a sound" />
+        <Button android:id="@+id/hubPeople" style="@style/ButtonOutline" android:text="People and their sounds" />
+        <Button android:id="@+id/hubLibrary" style="@style/ButtonOutline" android:text="Sound library" />
+        <Button android:id="@+id/hubDefault" style="@style/ButtonOutline" android:text="Default ringtone" />
+        <Button android:id="@+id/hubShared" style="@style/ButtonOutline" android:text="Shared Ringtone" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:textSize="22sp" android:text="Calls and assistants" />
+        <com.callertune.app.TunesButton style="@style/ButtonOutline" android:text="My Caller Tunes" />
+        <com.callertune.app.ScreeningButton style="@style/ButtonOutline" android:text="Call Screening" />
+        <com.callertune.app.AssistantButton style="@style/ButtonOutline" android:text="Message Assistant" />
+        <com.callertune.app.VoiceButton style="@style/ButtonOutline" android:text="Voice Assistant" />
+        <com.callertune.app.SipButton style="@style/ButtonOutline" android:text="App Calls (SIP)" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:textSize="22sp" android:text="App" />
+        <com.callertune.app.AppearanceButton style="@style/ButtonOutline" android:text="Appearance Studio" />
+        <Button android:id="@+id/hubSettings" style="@style/ButtonOutline" android:text="Settings" />
+        <com.callertune.app.UpdateButton style="@style/ButtonOutline" android:text="Check for updates" />
+    </LinearLayout>
+</ScrollView>

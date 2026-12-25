@@ -1,0 +1,11 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="10dp" android:paddingBottom="10dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/trackName" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:singleLine="true" android:textSize="17sp" />
+        <TextView android:id="@+id/trackMeta" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button android:id="@+id/trackPlay" style="@style/ButtonOutline" android:layout_width="44dp" android:layout_height="44dp" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:contentDescription="Preview" android:text="&#9654;" />
+    <Button android:id="@+id/trackUp" style="@style/ButtonOutline" android:layout_width="44dp" android:layout_height="44dp" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:contentDescription="Move up" android:text="&#8593;" />
+    <Button android:id="@+id/trackDown" style="@style/ButtonOutline" android:layout_width="44dp" android:layout_height="44dp" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:contentDescription="Move down" android:text="&#8595;" />
+    <Button android:id="@+id/trackRemove" style="@style/ButtonOutline" android:layout_width="44dp" android:layout_height="44dp" android:minWidth="0dp" android:minHeight="0dp" android:padding="0dp" android:contentDescription="Remove" android:text="&#10005;" />
+</LinearLayout>

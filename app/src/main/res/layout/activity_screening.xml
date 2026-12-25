@@ -1,0 +1,29 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="Call\nScreening" />
+        <TextView android:id="@+id/screenStatus" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/turnOn" style="@style/Button" android:text="Turn on screening" />
+        <Button android:id="@+id/allowContacts" style="@style/ButtonOutline" android:text="Allow contacts access" />
+        <Button android:id="@+id/allowNotify" style="@style/ButtonOutline" android:text="Allow notifications" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Unsaved numbers" />
+        <TextView android:id="@+id/choice" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/ring" style="@style/ButtonOutline" android:text="Ring and tell me" />
+        <Button android:id="@+id/silence" style="@style/ButtonOutline" android:text="Silence" />
+        <Button android:id="@+id/rejectUnknown" style="@style/ButtonOutline" android:text="Reject" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Saved contacts ring unless you block their number. Silence or Reject can also stop delivery, bank or hospital calls." />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Blocked numbers" />
+        <EditText android:id="@+id/blockNumber" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Phone number" android:inputType="phone"
+            android:textColor="@color/white" android:textColorHint="@color/muted" />
+        <Button android:id="@+id/block" style="@style/ButtonOutline" android:text="Block this number" />
+        <LinearLayout android:id="@+id/blockedList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Screened calls" />
+        <LinearLayout android:id="@+id/history" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <Button android:id="@+id/clearHistory" style="@style/ButtonOutline" android:text="Delete history" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,26 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back" android:src="@drawable/ic_back" />
+        <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Title" android:paddingStart="8dp" android:text="Settings" />
+    </LinearLayout>
+<com.callertune.app.AppearanceButton android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/ButtonOutline" android:text="Appearance Studio" />
+<Button android:id="@+id/defaultRingtone" style="@style/ButtonOutline" android:text="Default ringtone" />
+<Button android:id="@+id/library" style="@style/ButtonOutline" android:text="Manage audio library" />
+<Button android:id="@+id/permissions" style="@style/ButtonOutline" android:text="Contact permissions" />
+<LinearLayout style="@style/Card"><CheckBox android:id="@+id/pureBlack" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Theme: pure black background" /></LinearLayout>
+<LinearLayout style="@style/Card">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Ringtone preferences" android:textSize="18sp" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Muted" android:text="Collections change a contact's ringtone after their call ends. Turn this off to keep each contact's current ringtone." />
+<com.callertune.app.RotateCheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Change ringtone after each call" />
+<com.callertune.app.ShuffleDefaultCheckBox android:layout_width="match_parent" android:layout_height="wrap_content" android:text="New collections start in random order" />
+</LinearLayout>
+<Button android:id="@+id/phoneApp" style="@style/ButtonOutline" android:text="Make CallerTune my phone app" />
+<com.callertune.app.SecurityButton android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/ButtonOutline" android:text="Privacy and security check" />
+<Button android:id="@+id/restore" style="@style/ButtonOutline" android:text="Restore settings" />
+<Button android:id="@+id/eraseAll" style="@style/ButtonOutline" android:text="Erase all CallerTune data" />
+<Button android:id="@+id/about" style="@style/ButtonOutline" android:text="About CallerTune" />
+<com.callertune.app.UpdateButton android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/ButtonOutline" android:text="Check for updates" />
+<TextView android:id="@+id/version" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Muted" android:text="" android:gravity="center" android:layout_marginTop="20dp"/>
+</LinearLayout>
+</ScrollView>

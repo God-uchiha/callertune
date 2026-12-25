@@ -1,0 +1,36 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="40sp" android:text="Message\nAssistant" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="For callers you missed. It reads their text messages with AI on this phone and drafts replies. It does not answer voice calls. Your SMS plan may charge for messages." />
+        <com.callertune.app.VoiceButton style="@style/Button" android:text="Voice assistant" />
+        <com.callertune.app.SipButton style="@style/ButtonOutline" android:text="App calls (SIP)" />
+        <com.callertune.app.ModelButton style="@style/ButtonOutline" />
+        <TextView android:id="@+id/serverState" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="" />
+        <Button android:id="@+id/check" style="@style/ButtonOutline" android:text="Check again" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Caller" />
+        <EditText android:id="@+id/number" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Phone number" android:inputType="phone" />
+        <Button android:id="@+id/recent" style="@style/ButtonOutline" android:text="Pick a screened caller" />
+        <Button android:id="@+id/askThem" style="@style/ButtonOutline" android:text="Text them for a message" />
+        <EditText android:id="@+id/theirMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Paste their reply here" android:inputType="textMultiLine" />
+        <Button android:id="@+id/read" style="@style/Button" android:text="Let AI read it" />
+        <TextView android:id="@+id/result" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" />
+        <Button android:id="@+id/sendReply" style="@style/ButtonOutline" android:text="Open suggested reply in SMS" />
+        <Button android:id="@+id/speak" style="@style/ButtonOutline" android:text="Read summary aloud" />
+        <Button android:id="@+id/delete" style="@style/ButtonOutline" android:text="Delete conversation" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="Conversations" />
+        <LinearLayout android:id="@+id/threads" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:text="What it may tell callers" />
+        <EditText android:id="@+id/facts" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:textColorHint="@color/muted" android:hint="Example: I am free after 6 pm" android:inputType="textMultiLine" />
+
+        <TextView style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:textSize="22sp" android:visibility="gone" android:text="One-time setup" />
+        <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:text="Install Termux from F-Droid, then run these in it. The model download is about 1 GB. Keep Termux running while you use the assistant, and press Ctrl+C there to stop it." />
+        <TextView android:id="@+id/commands" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:textIsSelectable="true" android:typeface="monospace" />
+        <Button android:id="@+id/copy" style="@style/ButtonOutline" android:visibility="gone" android:text="Copy commands" />
+    </LinearLayout>
+</ScrollView>

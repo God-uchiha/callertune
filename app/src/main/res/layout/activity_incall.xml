@@ -1,0 +1,33 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp">
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:gravity="center" android:textColor="@color/muted" android:textSize="18sp" />
+    <LinearLayout android:id="@+id/infoBox" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:orientation="vertical">
+        <FrameLayout android:layout_width="120dp" android:layout_height="120dp" android:background="@drawable/avatar">
+            <TextView android:id="@+id/initial" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:textColor="@color/accent" android:textSize="46sp" />
+            <ImageView android:id="@+id/photo" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <TextView android:id="@+id/name" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:gravity="center" android:singleLine="true" android:ellipsize="end" android:textSize="30sp" />
+        <TextView android:id="@+id/number" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="18sp" />
+        <TextView android:id="@+id/sim" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:gravity="center" />
+    </LinearLayout>
+    <LinearLayout android:id="@+id/dtmfBox" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="vertical" android:visibility="gone">
+        <TextView android:id="@+id/dtmfDisplay" android:layout_width="match_parent" android:layout_height="52dp" android:gravity="center" android:singleLine="true" android:ellipsize="start" android:textColor="@color/muted" android:textSize="28sp" />
+        <LinearLayout android:id="@+id/dtmfGrid" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+    </LinearLayout>
+    <TextView android:id="@+id/otherBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:clickable="true" android:focusable="true" android:gravity="center" android:padding="12dp" android:singleLine="true" android:ellipsize="end" android:textSize="15sp" android:visibility="gone" />
+    <LinearLayout android:id="@+id/controls" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4dp" android:orientation="vertical" android:visibility="gone" />
+    <TextView android:id="@+id/endAnswer" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginBottom="12dp" android:clickable="true" android:focusable="true" android:gravity="center" android:singleLine="true" android:text="End current call and answer" android:textSize="14sp" android:visibility="gone" />
+    <LinearLayout android:id="@+id/ringRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="28dp" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/decline" android:layout_width="76dp" android:layout_height="76dp" android:padding="22dp" android:clickable="true" android:focusable="true" android:contentDescription="Decline call" android:src="@drawable/ic_call_end" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Decline" android:textColor="@color/muted" android:textSize="15sp" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_horizontal" android:orientation="vertical">
+            <ImageView android:id="@+id/answer" android:layout_width="76dp" android:layout_height="76dp" android:padding="22dp" android:clickable="true" android:focusable="true" android:contentDescription="Answer call" android:src="@drawable/ic_call" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Answer" android:textColor="@color/muted" android:textSize="15sp" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/endRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="28dp" android:layout_marginTop="8dp" android:gravity="center_horizontal" android:orientation="vertical" android:visibility="gone">
+        <ImageView android:id="@+id/end" android:layout_width="76dp" android:layout_height="76dp" android:padding="22dp" android:clickable="true" android:focusable="true" android:contentDescription="End call" android:src="@drawable/ic_call_end" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="End call" android:textColor="@color/muted" android:textSize="15sp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="22dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="Back"
+            android:src="@drawable/ic_back" />
+        <TextView style="@style/Muted" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="8dp" android:text="Ringtone collection" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:id="@+id/name" style="@style/Title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textSize="36sp" />
+            <TextView style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Give this contact several tracks. CallerTune changes the one that plays after each of their calls." />
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="18dp" android:background="@color/stroke" />
+            <TextView android:id="@+id/emptyTracks" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="No tracks yet. Add some from your audio library." />
+            <LinearLayout android:id="@+id/trackList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            <Button android:id="@+id/addTrack" style="@style/Button" android:layout_marginTop="16dp" android:text="Add a track" />
+            <Button android:id="@+id/mode" style="@style/ButtonOutline" android:text="Order" />
+            <Button android:id="@+id/applyNow" style="@style/ButtonOutline" android:text="Save and set on contact now" />
+            <TextView android:id="@+id/rotationStatus" style="@style/Muted" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" />
+            <Button android:id="@+id/allowPhone" style="@style/ButtonOutline" android:text="Allow automatic change" />
+            <Button android:id="@+id/removeCollection" style="@style/ButtonOutline" android:text="Delete collection" />
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/view_player" />
+</LinearLayout>
